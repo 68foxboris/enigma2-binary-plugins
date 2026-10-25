@@ -327,9 +327,10 @@ enum AVCodecID {
     AV_CODEC_ID_ASTC,
     AV_CODEC_ID_RW2,
     AV_CODEC_ID_IMM6,
+    AV_CODEC_ID_AV2,
 
     /* various PCM "codecs" */
-    AV_CODEC_ID_FIRST_AUDIO = 0x10000,     ///< A dummy id pointing at the start of audio codecs
+    AV_CODEC_ID_FIRST_AUDIO = 0x10000, ///< A dummy id pointing at the start of audio codecs
     AV_CODEC_ID_PCM_S16LE = 0x10000,
     AV_CODEC_ID_PCM_S16BE,
     AV_CODEC_ID_PCM_U16LE,
